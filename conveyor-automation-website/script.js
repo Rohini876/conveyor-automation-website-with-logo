@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!form.reportValidity()) return;
 
       // IMPORTANT: Replace this with the official company enquiry email.
-      const recipient = "YOUR_COMPANY_EMAIL@example.com";
+      const recipient = "rohinithendapani06@gmail.com";
       const data = new FormData(form);
       const subject = `Website Enquiry - ${data.get("product") || "Conveyor Automation"}`;
       const body = [
